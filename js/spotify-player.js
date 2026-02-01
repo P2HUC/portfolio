@@ -5,10 +5,10 @@
     // Song data - Replace these with actual file paths
     const playlist = [
         {
-            title: "Porcelain",
-            artist: "Bertie Newman",
-            src: "music/porcelain.mp3", // User needs to add files here
-            cover: "img/title1.jpg"
+            title: "Thằng điên",
+            artist: "Justatea",
+            src: "music/thangdien.mp3", // User needs to add files here
+            cover: "img/title3.jpg"
         },
         {
             title: "Riptide",
@@ -17,10 +17,10 @@
             cover: "img/title2.jpg"
         },
         {
-            title: "Thằng điên",
-            artist: "Justatea",
-            src: "music/thangdien.mp3",
-            cover: "img/title3.jpg"
+            title: "Porcelain",
+            artist: "Bertie Newman",
+            src: "music/porcelain.mp3",
+            cover: "img/title1.jpg"
         }
     ];
 
