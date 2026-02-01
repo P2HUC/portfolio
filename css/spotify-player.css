@@ -1,0 +1,121 @@
+
+/*** Spotify Music Player ***/
+.music-player-container {
+    max-width: 400px;
+    margin-top: 2rem;
+}
+
+.spotify-player {
+    background-color: #181818;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    color: #fff;
+    width: 100%;
+}
+
+.album-art img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.player-info {
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.player-info h6 {
+    color: #fff;
+    margin: 0;
+    font-size: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.player-info p {
+    color: #b3b3b3;
+    font-size: 14px;
+    margin: 0 0 10px 0;
+}
+
+.player-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 8px;
+}
+
+.control-btn {
+    background: none;
+    border: none;
+    color: #b3b3b3;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.2s;
+    padding: 0;
+}
+
+.control-btn:hover {
+    color: #fff;
+}
+
+.play-btn {
+    color: #fff;
+    background-color: #1DB954;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.play-btn:hover {
+    transform: scale(1.05);
+    background-color: #1ed760;
+    color: #fff;
+}
+
+.progress-container {
+    background-color: #535353;
+    height: 4px;
+    width: 100%;
+    border-radius: 2px;
+    cursor: pointer;
+    position: relative;
+}
+
+.progress-bar {
+    background-color: #1DB954; /* Spotify Green */
+    height: 100%;
+    width: 0%;
+    border-radius: 2px;
+    position: relative;
+    transition: width 0.1s linear;
+}
+
+.progress-container:hover .progress-bar {
+    background-color: #1ed760;
+}
+
+/* Optional: Add a handle on hover */
+.progress-container:hover .progress-bar::after {
+    content: '';
+    position: absolute;
+    right: -4px;
+    top: -3px;
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
